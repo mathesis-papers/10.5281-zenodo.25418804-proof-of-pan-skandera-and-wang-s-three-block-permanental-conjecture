@@ -5,13 +5,15 @@
 We prove Pan, Skandera, and Wang’s Conjecture 10.1 (arXiv:2610.04809v2, §10, p. 62) by comparing row counts for three consecutive intervals with those for the three residue classes modulo 3. For the antiadjacency matrix of a naturally labeled unit interval order, delete any k indices and split the remaining list into r consecutive blocks. The product of their principal permanents dominates the corresponding product on the original residue classes modulo r+k. This modulus is best possible uniformly in the matrix size.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25418805](https://doi.org/10.5281/zenodo.25418805)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25418804](https://doi.org/10.5281/zenodo.25418804)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [psw-three-block-permanental-inequality](https://mathesis-omega-research.apps.chrono-ai.fun/papers/psw-three-block-permanental-inequality?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Proof of Pan, Skandera, and Wang's three-block permanental conjecture. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/psw-three-block-permanental-inequality?version=2
+Haobo Ma, Wenlin Zhang (2026). Proof of Pan, Skandera, and Wang's three-block permanental conjecture. Mathesis, version 2. https://doi.org/10.5281/zenodo.25418805
 
 ## Statement progress
 
