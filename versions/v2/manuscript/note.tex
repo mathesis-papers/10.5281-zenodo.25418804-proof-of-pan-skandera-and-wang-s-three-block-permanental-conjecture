@@ -1,0 +1,132 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Proof of Pan, Skandera, and Wang's three-block permanental conjecture},pdfauthor={Haobo Ma, Wenlin Zhang},pdfsubject={Unit interval orders. CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\per}{\operatorname{per}}
+\title{Proof of Pan, Skandera, and Wang's\\three-block permanental conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small and ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove Pan, Skandera, and Wang's Conjecture~10.1 (arXiv:2610.04809v2, \S10, p.~62) by comparing row counts for three consecutive intervals with those for the three residue classes modulo~$3$.
+For the antiadjacency matrix of a naturally labeled unit interval order, delete any $k$ indices and split the remaining list into $r$ consecutive blocks. The product of their principal permanents dominates the corresponding product on the original residue classes modulo $r+k$. This modulus is best possible uniformly in the matrix size.
+\end{abstract}
+
+\section{From two blocks to several}
+Pan, Skandera, and Wang compared two consecutive blocks with the even and odd indices using descending star networks \cite[Theorem~5.1, p.~22]{psw}. Their three-block conjecture compares three intervals sharing their endpoints with the residue classes modulo~$3$. We prove the inequality even for disjoint blocks. The same argument allows deletions because a cut and a deletion each have a bounded effect on the number of rows with a given number of choices.
+
+Write $[n]=\{1,\dots,n\}$ for $n\ge1$ and $[a,b]=\{i\in\mathbb Z:a\le i\le b\}$. We use the matrix description of naturally labeled unit interval orders in \cite[\S2, pp.~2--4, Algorithm~2.2]{psw}. Their antiadjacency matrices are the matrices
+\[
+ A=(\mathbf 1_{\{j\le b_i\}})_{i,j\in[n]},\qquad
+ b_1\le\cdots\le b_n,\qquad i\le b_i\le n,\quad b_i\in\mathbb Z.
+\]
+For $S\subseteq[n]$ write $P(S)=\per A_{S,S}=\sum_{\sigma:S\to S}\prod_{i\in S} a_{i,\sigma(i)}$, summing over bijections and taking $P(\varnothing)=1$. For a positive integer $s$ put
+\[
+ R_j(s)=\{i\in[n]: i\equiv j\pmod s\},\qquad
+ F_s=\prod_{j=0}^{s-1}P(R_j(s)).
+\]
+
+\begin{theorem}\label{main}
+Remove $k$ indices from $[n]$, where $0\le k\le n$. Split the remaining increasing list into $r\ge1$ consecutive blocks $B_1,\ldots,B_r$, allowing empty blocks. Then
+\[
+ \prod_{a=1}^r P(B_a)\ \ge\ F_s\qquad(s\ge r+k).
+\]
+For fixed $r,k$, the smallest positive modulus valid for all $n$ is $r+k$.
+\end{theorem}
+
+\section{Counting choices}
+For every principal set $S$ we have
+\begin{equation}\label{factor}
+ P(S)=\prod_{i\in S}|S\cap[i,b_i]|.
+\end{equation}
+This is the full placement case of the Goldman--Joichi--White factorization for Ferrers boards \cite[Theorem~3.3, p.~4]{mitchell}. Indeed, assign columns to the rows in increasing order. All columns already used belong to $S\cap[1,b_i]$ by monotonicity. Their number is $|S\cap[1,i-1]|$. Subtracting leaves exactly the factor in \eqref{factor}, independently of the partial assignment.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+The factor at row $i$ in $F_s$ is $1+\lfloor(b_i-i)/s\rfloor$. On the block side give each deleted row a factor of one. Both products now have $n$ positive integer factors. We show that for every integer $t\ge1$ at least as many block factors as residue factors reach $t+1$.
+
+The residue factors reaching $t+1$ have indices
+\[
+ Q=\{i:b_i\ge i+st\}.
+\]
+Suppose $Q\ne\varnothing$ and let $q=\max Q$. Write $d$ for the number of deletions strictly before $q$. First count factors on the entire surviving list, before splitting it. At least $|Q|-1-d$ rows of $Q$ before $q$ survive. Each retains at least $st+1-k\ge t+1$ indices in $[i,b_i]$.
+
+Now $[q,q+st]$ lies in $[n]$ and contains at least $st+1-(k-d)$ survivors. For every surviving $i$ in this interval, $b_i\ge b_q\ge q+st$. Thus all but the last $t$ survivors there reach the threshold. Together the two counts give at least
+\[
+ (|Q|-1-d)+(st+1-k+d-t)=|Q|+(s-1)t-k
+\]
+qualifying rows. Splitting can disqualify only the last $t$ rows of each block other than the last, since any earlier row still has its next $t$ successors in its block. At least
+\[
+ |Q|+(s-r)t-k\ \ge\ |Q|
+\]
+rows therefore qualify. The comparison is automatic for empty $Q$ and at threshold one.
+
+Sort both lists of factors in decreasing order. At the threshold given by the $j$th residue factor, at least $j$ block factors qualify, so the $j$th block factor is at least as large. Multiplication proves the inequality.
+
+For sharpness take the all-ones matrix of order $r+k$ and split the survivors into singletons. The left side is one. For every positive $s<r+k$ some residue class has size at least two, so its permanent is at least two and $F_s>1$.
+\end{proof}
+
+\section{Consequences}
+\begin{corollary}[Pan--Skandera--Wang, Conjecture 10.1]\label{posed}
+For $1\le h_1<h_2\le n$,
+\[
+ P([1,h_1])\,P([h_1,h_2])\,P([h_2,n])\ \ge\ F_3.
+\]
+\end{corollary}
+\begin{proof}
+Use Theorem~\ref{main} with no deletions and blocks $[1,h_1]$, $[h_1+1,h_2]$, $[h_2+1,n]$. Adjoin $h_1$ to the second block and $h_2$ to the third. Every allowed bijection extends injectively by fixing the added index because the diagonal entries are one. This includes the case $h_2=n$.
+\end{proof}
+
+Pan states the same conjecture in his dissertation \cite[Conjecture~8.1, p.~61]{pan}. It appears as Conjecture~9.1 on p.~54 of \cite{first} and Conjecture~10.1 on p.~62 of \cite{psw}.
+
+\begin{corollary}[Pan--Skandera--Wang]\label{related}
+For $h,p\in[n]$ and $s\ge2$,
+\[
+ P([1,h])P([h+1,n])\ge F_s,\qquad
+ P([n]\setminus\{p\})P(\{p\})\ge F_s.
+\]
+Also $F_s\ge F_{s+1}$ for every $s\ge1$.
+\end{corollary}
+\begin{proof}
+Take $(r,k)=(2,0)$ with a cut after $h$, then $(r,k)=(1,1)$ deleting $p$, and use $P(\{p\})=1$. Each factor $1+\lfloor(b_i-i)/s\rfloor$ decreases weakly with $s$.
+\end{proof}
+
+These comparisons recover the bounds stated in \cite[pp.~143--144]{gas} and proved in \cite[Theorems~5.1, 5.2, 6.4 and Corollaries~6.5, 6.6, pp.~22--27]{psw}. For general totally nonnegative matrices (all minors nonnegative), the authors prove the two-block parity bound \cite[Theorem~9.11, p.~61]{psw}. Their matrix $M(k)$ on p.~24 of \cite{psw} gives a difference of $-k$ for the singleton parity bound at $n=4$, $p=3$, answering Pan's Problem~8.2 \cite[p.~61]{pan} negatively for any $k>0$. The classification, general matrix comparisons and Bruhat order questions in \cite[Problems~10.2--10.5, p.~62]{psw} remain outside our argument.
+
+\paragraph{Formal scope.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/101c743d1193636d29495843004f36eec0e9621d/D5/S3/Combinatorics/Permanental/PanSkanderaWangThreeBlocks.lean\#L808}{Lean source for the three-block inequality},
+\texttt{conjecture\_10\_1} proves Corollary~\ref{posed} for real matrices of the displayed form, including both shared endpoints.
+The declaration \texttt{principalPermanent\_eq\_rowFactor\_prod} proves \eqref{factor}.
+Theorem~\ref{main}, its sharpness and Corollary~\ref{related} have written proofs here.
+
+\begin{thebibliography}{9}
+\bibitem{mitchell} A.~G. Mitchell, \emph{The inverse rook problem on Ferrers boards},
+\href{https://arxiv.org/abs/math/0407007v1}{arXiv:math/0407007v1} (2004).
+\bibitem{pan} S.~Pan, \href{https://preserve.lehigh.edu/system/files/derivatives/coverpage/504174.pdf}{\emph{Permanental Inequalities and Unit Interval Orders}}, Ph.D. dissertation, Lehigh University, May 2026.
+\bibitem{gas} S.~Pan, M.~Skandera and J.~Wang, \emph{Permanental inequalities and unit interval orders}, EPTCS \textbf{445} (2026), 139--147. \href{https://doi.org/10.4204/EPTCS.445.17}{doi:10.4204/EPTCS.445.17}.
+\bibitem{first} S.~Pan, M.~Skandera and J.~Wang, \emph{Permanental inequalities and unit interval orders}, \href{https://arxiv.org/abs/2610.04809v1}{arXiv:2610.04809v1} (2026).
+\bibitem{psw} S.~Pan, M.~Skandera and J.~Wang, \emph{From unit interval orders to totally nonnegative matrices: permanental inequalities and Bruhat-increasing bijections}, \href{https://arxiv.org/abs/2610.04809v2}{arXiv:2610.04809v2} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

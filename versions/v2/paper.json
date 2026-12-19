@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 60660,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "49b63c2bc12ee94163d643f760448335f5e58c47e35f2f03009e29b630a04924",
+      "sha256": "49b63c2bc12ee94163d643f760448335f5e58c47e35f2f03009e29b630a04924"
+    },
+    "source": {
+      "bytes": 5538,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "e8cece8d06655a91134d302a25db9717b1b324a870db3abe7887ff2d67ed6017",
+      "sha256": "e8cece8d06655a91134d302a25db9717b1b324a870db3abe7887ff2d67ed6017"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Pan, Skandera, and Wang’s Conjecture 10.1 (arXiv:2610.04809v2, §10, p. 62) by comparing row counts for three consecutive intervals with those for the three residue classes modulo 3. For the antiadjacency matrix of a naturally labeled unit interval order, delete any k indices and split the remaining list into r consecutive blocks. The product of their principal permanents dominates the corresponding product on the original residue classes modulo r+k. This modulus is best possible uniformly in the matrix size.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "101c743d1193636d29495843004f36eec0e9621d",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/101c743d1193636d29495843004f36eec0e9621d/D5/S3/Combinatorics/Permanental/PanSkanderaWangThreeBlocks.lean#L808"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 60660,
+      "sha256": "49b63c2bc12ee94163d643f760448335f5e58c47e35f2f03009e29b630a04924",
+      "url": "/api/v1/collected-papers/psw-three-block-permanental-inequality/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T13:32:12.981957578Z",
+    "record": "psw-three-block-permanental-inequality",
+    "repository_name": "10.5281-zenodo.25418804-proof-of-pan-skandera-and-wang-s-three-block-permanental-conjecture",
+    "source": {
+      "bytes": 5538,
+      "sha256": "e8cece8d06655a91134d302a25db9717b1b324a870db3abe7887ff2d67ed6017",
+      "url": "/api/v1/collected-papers/psw-three-block-permanental-inequality/files/source?version=2"
+    },
+    "title": "Proof of Pan, Skandera, and Wang's three-block permanental conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T13:32:12.981957578Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "psw-three-block-permanental-inequality"
+  }
+}

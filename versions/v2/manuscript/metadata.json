@@ -1,0 +1,23 @@
+{
+  "id": "psw-three-block-permanental-inequality",
+  "revision": 2,
+  "problem_ids": [
+    "psw-three-block-permanental-inequality"
+  ],
+  "topic": "Pan, Skandera, and Wang's three-block permanental conjecture for unit interval orders",
+  "title": "Proof of Pan, Skandera, and Wang's three-block permanental conjecture",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove Pan, Skandera, and Wang’s Conjecture 10.1 (arXiv:2610.04809v2, §10, p. 62) by comparing row counts for three consecutive intervals with those for the three residue classes modulo 3. For the antiadjacency matrix of a naturally labeled unit interval order, delete any k indices and split the remaining list into r consecutive blocks. The product of their principal permanents dominates the corresponding product on the original residue classes modulo r+k. This modulus is best possible uniformly in the matrix size.",
+  "summary": "Theorem 1 gives the sharp bound for blocks after deletions. The Lean declarations cover the principal permanent factorization and the three-block inequality with shared endpoints. The general inequality, sharpness and Corollary 3 have written proofs.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/101c743d1193636d29495843004f36eec0e9621d/D5/S3/Combinatorics/Permanental/PanSkanderaWangThreeBlocks.lean#L808"
+}

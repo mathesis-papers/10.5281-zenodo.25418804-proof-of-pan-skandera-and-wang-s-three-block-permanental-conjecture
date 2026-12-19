@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:psw-three-block-permanental-inequality:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "101c743d1193636d29495843004f36eec0e9621d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/101c743d1193636d29495843004f36eec0e9621d/D5/S3/Combinatorics/Permanental/PanSkanderaWangThreeBlocks.lean#L808"
+      },
+      "lineage": "collected:psw-three-block-permanental-inequality:s1",
+      "macros": {
+        "\\per": "\\operatorname{per}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "psw-three-block-permanental-inequality",
+      "scope": "in_scope",
+      "statement": "Remove $k$ indices from $[n]$, where $0\\le k\\le n$. Split the remaining increasing list into $r\\ge1$ consecutive blocks $B_1,\\ldots,B_r$, allowing empty blocks. Then\n\\[\n \\prod_{a=1}^r P(B_a)\\ \\ge\\ F_s\\qquad(s\\ge r+k).\n\\]\nFor fixed $r,k$, the smallest positive modulus valid for all $n$ is $r+k$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of Pan, Skandera, and Wang's three-block permanental conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "psw-three-block-permanental-inequality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:psw-three-block-permanental-inequality:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "101c743d1193636d29495843004f36eec0e9621d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/101c743d1193636d29495843004f36eec0e9621d/D5/S3/Combinatorics/Permanental/PanSkanderaWangThreeBlocks.lean#L808"
+      },
+      "lineage": "collected:psw-three-block-permanental-inequality:s2",
+      "macros": {
+        "\\per": "\\operatorname{per}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "psw-three-block-permanental-inequality",
+      "scope": "in_scope",
+      "statement": "For $1\\le h_1<h_2\\le n$,\n\\[\n P([1,h_1])\\,P([h_1,h_2])\\,P([h_2,n])\\ \\ge\\ F_3.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of Pan, Skandera, and Wang's three-block permanental conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "psw-three-block-permanental-inequality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:psw-three-block-permanental-inequality:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "101c743d1193636d29495843004f36eec0e9621d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/101c743d1193636d29495843004f36eec0e9621d/D5/S3/Combinatorics/Permanental/PanSkanderaWangThreeBlocks.lean#L808"
+      },
+      "lineage": "collected:psw-three-block-permanental-inequality:s3",
+      "macros": {
+        "\\per": "\\operatorname{per}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "psw-three-block-permanental-inequality",
+      "scope": "in_scope",
+      "statement": "For $h,p\\in[n]$ and $s\\ge2$,\n\\[\n P([1,h])P([h+1,n])\\ge F_s,\\qquad\n P([n]\\setminus\\{p\\})P(\\{p\\})\\ge F_s.\n\\]\nAlso $F_s\\ge F_{s+1}$ for every $s\\ge1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of Pan, Skandera, and Wang's three-block permanental conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "psw-three-block-permanental-inequality"
+    }
+  ]
+}
